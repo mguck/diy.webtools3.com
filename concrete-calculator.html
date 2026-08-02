@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Concrete Calculator: Cubic Yards, Bags & Cost | HomeCalc Pro</title>
+<meta name="description" content="Free concrete calculator. Estimate cubic yards, bags, and cost for slabs, footings, and foundations. Perfect for driveways, patios, and shed bases.">
+<meta name="keywords" content="concrete calculator, how much concrete do I need, cubic yard calculator, concrete bag calculator, concrete slab calculator, concrete cost calculator">
+<meta name="author" content="HomeCalc Pro Editorial Team">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://diy.webtools3.com/concrete-calculator.html">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22url(%23fg)%22/%3E%3Ctext x=%2250%22 y=%2270%22 font-size=%2260%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial, sans-serif%22%3EH%3C/text%3E%3Cdefs%3E%3ClinearGradient id=%22fg%22 x1=%220%22 y1=%220%22 x2=%22100%22 y2=%22100%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop stop-color=%22%232563eb%22/%3E%3Cstop offset=%221%22 stop-color=%22%231d4ed8%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22url(%23fg)%22/%3E%3Ctext x=%2250%22 y=%2270%22 font-size=%2260%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial, sans-serif%22%3EH%3C/text%3E%3Cdefs%3E%3ClinearGradient id=%22fg%22 x1=%220%22 y1=%220%22 x2=%22100%22 y2=%22100%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop stop-color=%22%232563eb%22/%3E%3Cstop offset=%221%22 stop-color=%22%231d4ed8%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E">
+<meta property="og:title" content="Concrete Calculator: Cubic Yards, Bags & Cost | HomeCalc Pro">
+<meta property="og:description" content="Free concrete calculator. Estimate cubic yards, bags, and cost for slabs, footings, and foundations. Perfect for driveways, patios, and shed bases.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://diy.webtools3.com/concrete-calculator.html">
+<meta property="og:image" content="https://diy.webtools3.com/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Concrete Calculator: Cubic Yards, Bags & Cost | HomeCalc Pro">
+<meta name="twitter:description" content="Free concrete calculator. Estimate cubic yards, bags, and cost for slabs, footings, and foundations. Perfect for driveways, patios, and shed bases.">
+<meta name="twitter:image" content="https://diy.webtools3.com/og-image.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much concrete do I need for a 10x10 slab?","acceptedAnswer":{"@type":"Answer","text":"For a 10×10 foot slab at 4 inches thick, you need approximately 1.23 cubic yards of concrete, or about 56 bags of 80-lb concrete mix. At 6 inches thick, you need 1.85 cubic yards or about 84 bags. Always round up to the nearest half-yard when ordering ready-mix concrete."}},{"@type":"Question","name":"How many bags of concrete in a cubic yard?","acceptedAnswer":{"@type":"Answer","text":"One cubic yard of concrete requires approximately 45 bags of 80-lb concrete mix, or 60 bags of 60-lb mix. An 80-lb bag yields about 0.6 cubic feet of concrete."}},{"@type":"Question","name":"How thick should a concrete slab be?","acceptedAnswer":{"@type":"Answer","text":"Most residential concrete slabs are 4 inches thick. Driveways and garage floors should be 5–6 inches thick. Shed foundations and patios can be 4 inches. Footings for foundations are typically 8–12 inches thick."}},{"@type":"Question","name":"Should I use bagged concrete or ready-mix?","acceptedAnswer":{"@type":"Answer","text":"Use bagged concrete for projects under 1 cubic yard. For projects over 1 cubic yard, ready-mix concrete is almost always cheaper per cubic yard and saves enormous labor."}},{"@type":"Question","name":"How much does concrete cost per cubic yard?","acceptedAnswer":{"@type":"Answer","text":"As of 2026, the national average for ready-mix concrete is $130–$170 per cubic yard. Bagged concrete costs about $5–$7 per 80-lb bag, which works out to roughly $225–$315 per cubic yard."}}]}</script>
+<style>
+:root{--primary:#2563eb;--primary-dark:#1d4ed8;--secondary:#10b981;--accent:#f59e0b;--bg:#f8fafc;--card:#ffffff;--text:#1e293b;--text-light:#64748b;--border:#e2e8f0;--radius:12px;--shadow:0 4px 6px -1px rgba(0,0,0,0.1),0 2px 4px -2px rgba(0,0,0,0.1);--shadow-lg:0 10px 15px -3px rgba(0,0,0,0.1),0 4px 6px -4px rgba(0,0,0,0.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+img,svg{max-width:100%;height:auto}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;padding:16px 0;position:sticky;top:0;z-index:100;box-shadow:var(--shadow-lg)}
+header .container{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.4rem;font-weight:700;text-decoration:none;color:#fff}
+.logo svg{width:36px;height:36px}
+nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+nav a{color:rgba(255,255,255,0.9);text-decoration:none;font-weight:500;transition:color .2s;font-size:.95rem}
+nav a:hover{color:#fff}
+.mobile-menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--primary),#1e40af);color:#fff;padding:60px 0 50px;text-align:center}
+.hero h1{font-size:2.8rem;font-weight:800;margin-bottom:16px;letter-spacing:-0.02em}
+.hero p{font-size:1.2rem;opacity:.9;max-width:700px;margin:0 auto 30px}
+.hero-stats{display:flex;justify-content:center;gap:40px;margin-top:30px;flex-wrap:wrap}
+.hero-stat{text-align:center}
+.hero-stat .num{font-size:2rem;font-weight:800}
+.hero-stat .label{font-size:.9rem;opacity:.8}
+.breadcrumb{background:#fff;border-bottom:1px solid var(--border);padding:12px 0;font-size:.85rem;color:var(--text-light)}
+.breadcrumb a{color:var(--primary);text-decoration:none}
+.breadcrumb span{margin:0 8px}
+main{padding:40px 0}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;margin-bottom:24px}
+.card h2{font-size:1.6rem;margin-bottom:16px;color:var(--text);display:flex;align-items:center;gap:10px}
+.card h2 svg{width:28px;height:28px;color:var(--primary)}
+.card h3{font-size:1.2rem;margin:20px 0 10px;color:var(--text)}
+.card p{margin-bottom:12px;color:var(--text-light)}
+.card ul{margin:12px 0 12px 20px;color:var(--text-light)}
+.card li{margin-bottom:6px}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:30px 0}
+.tool-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;transition:transform .2s,box-shadow .2s;text-decoration:none;color:var(--text);border:1px solid var(--border)}
+.tool-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
+.tool-card .icon{width:48px;height:48px;background:linear-gradient(135deg,var(--primary),var(--primary-dark));border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.tool-card .icon svg{width:28px;height:28px;color:#fff}
+.tool-card h3{font-size:1.2rem;margin-bottom:8px}
+.tool-card p{font-size:.9rem;color:var(--text-light)}
+.calculator{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;margin-bottom:24px;border:1px solid var(--border)}
+.calculator h2{font-size:1.5rem;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-weight:600;margin-bottom:6px;font-size:.95rem}
+.form-group input,.form-group select{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:8px;font-size:1rem;transition:border-color .2s,box-shadow .2s}
+.form-group input:focus,.form-group select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(37,99,235,0.1)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.form-row{grid-template-columns:1fr}}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;border:none;padding:14px 28px;border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer;transition:transform .2s,box-shadow .2s;width:100%}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 16px -4px rgba(37,99,235,0.3)}
+.btn-primary:active{transform:translateY(0)}
+.result-box{background:linear-gradient(135deg,#f0fdf4,#dcfce7);border:1px solid #86efac;border-radius:8px;padding:20px;margin-top:20px;display:none}
+.result-box.show{display:block}
+.result-box h3{color:#166534;margin-bottom:12px;font-size:1.1rem}
+.result-item{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed #bbf7d0}
+.result-item:last-child{border-bottom:none;font-weight:700;color:#166534;font-size:1.1rem}
+.faq-item{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden;border:1px solid var(--border)}
+.faq-question{padding:18px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;transition:background .2s}
+.faq-question:hover{background:#f8fafc}
+.faq-question::after{content:'+';font-size:1.4rem;color:var(--primary);transition:transform .2s}
+.faq-item.active .faq-question::after{transform:rotate(45deg)}
+.faq-answer{padding:0 24px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s;color:var(--text-light);line-height:1.7}
+.faq-item.active .faq-answer{padding:0 24px 18px;max-height:800px}
+.toc{background:#f1f5f9;border-radius:8px;padding:20px;margin-bottom:24px}
+.toc h3{font-size:1rem;margin-bottom:12px}
+.toc ul{list-style:none;margin:0}
+.toc li{margin-bottom:8px}
+.toc a{color:var(--primary);text-decoration:none;font-size:.95rem}
+.toc a:hover{text-decoration:underline}
+.related-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+.related-tool{background:#f8fafc;border-radius:8px;padding:16px;text-decoration:none;color:var(--text);border:1px solid var(--border);transition:all .2s}
+.related-tool:hover{background:#fff;border-color:var(--primary);box-shadow:var(--shadow)}
+.related-tool h4{font-size:1rem;margin-bottom:4px}
+.related-tool p{font-size:.85rem;color:var(--text-light)}
+.adsense-placeholder{background:#f1f5f9;border:2px dashed var(--border);border-radius:8px;padding:40px;text-align:center;color:var(--text-light);margin:24px 0;font-size:.9rem}
+.adsense-placeholder span{display:block;font-weight:600;color:var(--text);margin-bottom:4px}
+.disclaimer{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:16px;margin:24px 0;font-size:.9rem;color:#92400e}
+.disclaimer strong{color:#78350f}
+.affiliate-box{background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:16px;margin:20px 0;font-size:.9rem;color:#1e40af}
+.affiliate-box a{color:var(--primary);font-weight:600}
+.schema-json{display:none}
+.seo-article h2{font-size:1.4rem;margin:28px 0 12px;color:var(--text)}
+.seo-article h3{font-size:1.15rem;margin:20px 0 8px;color:var(--text)}
+.seo-article p{margin-bottom:12px;color:var(--text-light);line-height:1.75}
+.seo-article ul{margin:12px 0 12px 24px;color:var(--text-light)}
+.seo-article li{margin-bottom:8px;line-height:1.65}
+.seo-article strong{color:var(--text)}
+.comparison-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.9rem}
+.comparison-table th{background:#f1f5f9;padding:10px;text-align:left;border-bottom:2px solid var(--border);font-weight:600}
+.comparison-table td{padding:10px;border-bottom:1px solid var(--border);color:var(--text-light)}
+.comparison-table tr:hover td{background:#f8fafc}
+.tip-box{background:#ecfdf5;border-left:4px solid var(--secondary);padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0}
+.tip-box strong{color:#065f46}
+.tip-box p{margin:0;color:#065f46}
+.warning-box{background:#fef2f2;border-left:4px solid #ef4444;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0}
+.warning-box strong{color:#991b1b}
+.warning-box p{margin:0;color:#991b1b}
+footer{background:#0f172a;color:#94a3b8;padding:40px 0 20px;margin-top:40px}
+footer .container{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+footer h4{color:#f8fafc;margin-bottom:16px;font-size:1.1rem}
+footer a{color:#94a3b8;text-decoration:none;display:block;margin-bottom:10px;transition:color .2s}
+footer a:hover{color:#fff}
+footer .bottom{border-top:1px solid #1e293b;margin-top:30px;padding-top:20px;text-align:center;font-size:.85rem}
+@media(max-width:768px){.hero h1{font-size:2rem}.hero-stats{gap:20px}.mobile-menu-btn{display:block}nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--primary-dark);flex-direction:column;padding:20px;gap:16px}nav.active{display:flex}.form-row{grid-template-columns:1fr}.tool-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://diy.webtools3.com/index.html"},{"@type":"ListItem","position":2,"name":"Concrete Calculator","item":"https://diy.webtools3.com/concrete-calculator.html"}]}</script>
+</head>
+<body>
+<header>
+  <div class="container">
+    <a href="index.html" class="logo"><svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="36" rx="8" fill="url(#lg)"/><path d="M8 26L14 12L20 26M11 20H17" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 26V12M22 12L26 16M22 12L18 16" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs></svg> HomeCalc Pro</a>
+    <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+    <nav>
+      <a href="paint-calculator.html">Paint</a>
+      <a href="concrete-calculator.html">Concrete</a>
+      <a href="flooring-calculator.html">Flooring</a>
+      <a href="tile-calculator.html">Tile</a>
+      <a href="drywall-calculator.html">Drywall</a>
+      <a href="mulch-calculator.html">Mulch</a>
+      <a href="gravel-calculator.html">Gravel</a>
+      <a href="fence-calculator.html">Fence</a>
+      <a href="sod-calculator.html">Sod</a>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb"><div class="container"><a href="index.html">Home</a> <span>/</span> Concrete Calculator</div></div>
+<main class="container">
+  <div class="calculator">
+    <h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.158a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.5-1.221V10.5a2.25 2.25 0 012.25-2.25h.5c.331 0 .647.048.94.142a2.18 2.18 0 001.06 0c.293-.094.609-.142.94-.142h.5a2.25 2.25 0 012.25 2.25v4.128"/></svg> Concrete Calculator</h2>
+    <p style="color:var(--text-light);margin-bottom:20px">Calculate cubic yards, bags, and cost for slabs, footings, and foundations. Works for driveways, patios, and shed bases.</p>
+    <div class="form-row"><div class="form-group"><label>Project Type</label><select id="ctype" onchange="toggleConcType()"><option value="slab">Slab / Patio / Driveway</option><option value="footing">Footing / Foundation</option><option value="column">Column / Post</option></select></div><div class="form-group"><label>Length (ft)</label><input type="number" id="cl" placeholder="e.g. 10" step="0.1" min="0"></div></div>
+    <div class="form-row"><div class="form-group"><label>Width (ft)</label><input type="number" id="cw" placeholder="e.g. 10" step="0.1" min="0"></div><div class="form-group" id="cdgroup"><label>Thickness / Depth (inches)</label><input type="number" id="cd" placeholder="e.g. 4" step="0.25" min="0" value="4"></div></div>
+    <div class="form-row"><div class="form-group"><label>Concrete Type</label><select id="cmix"><option value="bag80">80-lb Bagged Mix</option><option value="bag60">60-lb Bagged Mix</option><option value="readymix">Ready-Mix (per cubic yard)</option></select></div><div class="form-group"><label>Price per Unit ($)</label><input type="number" id="cprice" placeholder="e.g. 6" step="0.01" min="0" value="6"></div></div>
+    <div class="form-row"><div class="form-group"><label>Waste Factor (%)</label><input type="number" id="cwaste" placeholder="e.g. 5" min="0" max="50" value="5"></div><div class="form-group"><label>Delivery Fee ($)</label><input type="number" id="cdelivery" placeholder="e.g. 75" step="0.01" min="0" value="0"></div></div>
+    <button class="btn-primary" onclick="calcConcrete()">Calculate Concrete Needed</button>
+    <div class="result-box" id="cresult">
+      <h3>📊 Concrete Estimate</h3>
+      <div class="result-item"><span>Volume (cubic feet)</span><span id="vcf">—</span></div>
+      <div class="result-item"><span>Volume (cubic yards)</span><span id="vcy">—</span></div>
+      <div class="result-item"><span id="cbaglabel">Bags Needed (with waste)</span><span id="cbags">—</span></div>
+      <div class="result-item"><span>Material Cost</span><span id="ccost">—</span></div>
+      <div class="result-item"><span>Delivery Fee</span><span id="cdel">—</span></div>
+      <div class="result-item" style="font-size:1.2rem"><span>Total Estimated Cost</span><span id="ctotal">—</span></div>
+      <p style="margin-top:12px;font-size:.85rem;color:#166534">Always round up to the nearest half-yard when ordering ready-mix. Suppliers do not sell partial yards.</p>
+    </div>
+  </div>
+
+  <div class="affiliate-box"><strong>💡 Shop Concrete Tools on Amazon</strong><br>Need a concrete mixer, wheelbarrow, or finishing tools? Browse top-rated concrete supplies on <a href="https://www.amazon.com/s?k=concrete+tools&tag=homecalcpro-20" target="_blank" rel="nofollow sponsored">Amazon</a>. HomeCalc Pro is an Amazon Associate and earns from qualifying purchases.</div>
+
+  <div class="adsense-placeholder"><span>Advertisement</span>Google AdSense placeholder — responsive ad unit<br><small>Insert your AdSense code here after approval</small></div>
+
+  <div class="toc"><h3>📑 Table of Contents</h3><ul><li><a href="#how-much">How Much Concrete Do I Need?</a></li><li><a href="#bags">How Many Bags in a Cubic Yard?</a></li><li><a href="#thickness">How Thick Should a Slab Be?</a></li><li><a href="#cost">Concrete Cost Per Cubic Yard (2026)</a></li><li><a href="#bag-vs-ready">Bagged vs. Ready-Mix: Which to Choose?</a></li><li><a href="#faq">Frequently Asked Questions</a></li></ul></div>
+
+  <div class="card seo-article" id="how-much">
+    <h2>How Much Concrete Do I Need?</h2>
+    <p>The most common mistake DIYers make with concrete is underestimating the volume. Concrete is sold by the cubic yard, but most people think in square feet. The missing piece is thickness. A 10×10 patio is 100 square feet, but at 4 inches thick it needs 1.23 cubic yards. At 6 inches, it needs 1.85 cubic yards. That is a 50% difference in material and cost.</p>
+    <p>Here is the exact formula contractors use:</p>
+    <ul>
+      <li><strong>Step 1:</strong> Measure length and width in feet. Multiply them to get square footage.</li>
+      <li><strong>Step 2:</strong> Measure thickness in inches. Divide by 12 to convert to feet.</li>
+      <li><strong>Step 3:</strong> Multiply square footage by thickness (in feet) to get cubic feet.</li>
+      <li><strong>Step 4:</strong> Divide cubic feet by 27 to get cubic yards.</li>
+      <li><strong>Step 5:</strong> Add a 5–10% waste factor. Concrete is messy, forms are rarely perfect, and you do not want to stop mid-pour to run for more bags.</li>
+    </ul>
+    <p>Example: a 12×16 foot shed foundation, 4 inches thick. 12 × 16 = 192 sq ft. 4 inches ÷ 12 = 0.333 ft. 192 × 0.333 = 64 cubic feet. 64 ÷ 27 = 2.37 cubic yards. Add 5% waste = 2.49 cubic yards. Round up to <strong>2.5 cubic yards</strong>.</p>
+  </div>
+
+  <div class="card seo-article" id="bags">
+    <h2>How Many Bags of Concrete in a Cubic Yard?</h2>
+    <p>This is the second most common question, and the answer depends entirely on bag size:</p>
+    <ul>
+      <li><strong>80-lb bag:</strong> yields approximately 0.6 cubic feet. You need about 45 bags per cubic yard.</li>
+      <li><strong>60-lb bag:</strong> yields approximately 0.45 cubic feet. You need about 60 bags per cubic yard.</li>
+      <li><strong>50-lb bag:</strong> yields approximately 0.375 cubic feet. You need about 72 bags per cubic yard.</li>
+      <li><strong>40-lb bag:</strong> yields approximately 0.3 cubic feet. You need about 90 bags per cubic yard.</li>
+    </ul>
+    <p>Most home improvement stores stock 80-lb and 60-lb bags. The 80-lb bag is the better value per pound of cement, but it is heavy. If you are working alone or mixing by hand in a wheelbarrow, 60-lb bags are easier to handle.</p>
+    <p>One important note: bagged concrete is convenient, but it is labor-intensive. Mixing 45 bags by hand in a wheelbarrow is a full day of backbreaking work. For anything over 1 cubic yard, strongly consider renting a small electric mixer (about $50/day) or ordering ready-mix.</p>
+  </div>
+
+  <div class="card seo-article" id="thickness">
+    <h2>How Thick Should a Concrete Slab Be?</h2>
+    <p>Thickness is not just about strength—it is about what the slab needs to support and how long it needs to last:</p>
+    <ul>
+      <li><strong>Sidewalks and garden paths:</strong> 3–4 inches. No vehicle traffic, minimal load.</li>
+      <li><strong>Patios and shed bases:</strong> 4 inches. Standard for residential foot traffic and light storage.</li>
+      <li><strong>Driveways (passenger cars):</strong> 5 inches. Handles daily vehicle weight without cracking.</li>
+      <li><strong>Driveways (trucks / RVs):</strong> 6 inches. Required for heavier vehicles. Consider rebar reinforcement.</li>
+      <li><strong>Garage floors:</strong> 5–6 inches. Vehicle weight plus tool cabinets and workbenches.</li>
+      <li><strong>Footings for foundations:</strong> 8–12 inches thick and 16–24 inches wide. Depends on local codes and soil bearing capacity.</li>
+    </ul>
+    <p>Always check with your local building department before pouring footings or foundation slabs. They will have specific requirements based on your soil type, frost line depth, and local seismic activity.</p>
+  </div>
+
+  <div class="card seo-article" id="cost">
+    <h2>Concrete Cost Per Cubic Yard (2026)</h2>
+    <p>Concrete prices have risen steadily over the past few years due to fuel costs and cement shortages. Here is what you can expect to pay in 2026:</p>
+    <ul>
+      <li><strong>Ready-mix concrete (national average):</strong> $130–$170 per cubic yard for standard 3000 PSI mix. High-strength 4000 PSI mix adds $10–$20 per yard.</li>
+      <li><strong>Bagged concrete (80-lb):</strong> $5–$7 per bag. At 45 bags per yard, that is $225–$315 per cubic yard.</li>
+      <li><strong>Delivery fee:</strong> $50–$100 per load for ready-mix. Some suppliers waive this for orders over 5 yards.</li>
+      <li><strong>Short-load fee:</strong> $50–$100 extra if you order less than 3–5 cubic yards. This is why small projects often favor bagged concrete.</li>
+      <li><strong>Reinforcement (rebar / wire mesh):</strong> $0.50–$1.50 per square foot depending on material and spacing.</li>
+      <li><strong>Finishing (sealer, color, stamp):</strong> $2–$8 per square foot for decorative finishes.</li>
+    </ul>
+    <p>The math is simple: for projects under 1 cubic yard, bagged concrete is usually cheaper because you avoid delivery and short-load fees. For projects over 1 cubic yard, ready-mix is almost always the better value.</p>
+  </div>
+
+  <div class="card seo-article" id="bag-vs-ready">
+    <h2>Bagged Concrete vs. Ready-Mix: Which Should You Choose?</h2>
+    <p><strong>Choose bagged concrete when:</strong></p>
+    <ul>
+      <li>Your project is under 1 cubic yard (about 45 bags of 80-lb mix)</li>
+      <li>You have plenty of time and do not mind mixing by hand or with a small mixer</li>
+      <li>You need to work in stages (e.g., pouring a walkway one section at a time)</li>
+      <li>Access is tight and a concrete truck cannot reach your site</li>
+      <li>You want to avoid delivery scheduling and minimum order requirements</li>
+    </ul>
+    <p><strong>Choose ready-mix concrete when:</strong></p>
+    <ul>
+      <li>Your project is 1 cubic yard or larger</li>
+      <li>You want to pour the entire project in one continuous session (critical for slabs)</li>
+      <li>You have access for a concrete truck or pump</li>
+      <li>You value your time and back more than the delivery fee</li>
+      <li>You need a specific mix design (e.g., high-strength, fiber-reinforced, or colored concrete)</li>
+    </ul>
+    <p>One hybrid option: some suppliers offer "short-load" ready-mix service with a small truck. This is perfect for 1–3 yard projects. You get the convenience of pre-mixed concrete without the massive minimum order.</p>
+  </div>
+
+  <div class="disclaimer"><strong>Disclaimer:</strong> This calculator provides estimates only. Actual concrete requirements vary based on form accuracy, surface conditions, and compaction. Always consult a structural engineer for foundation and footing work. HomeCalc Pro is not liable for material shortages or structural issues.</div>
+
+  <div class="adsense-placeholder"><span>Advertisement</span>Google AdSense placeholder — responsive ad unit<br><small>Insert your AdSense code here after approval</small></div>
+
+  <div class="card" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item"><div class="faq-question">How much concrete do I need for a 10×10 slab?</div><div class="faq-answer">For a 10×10 foot slab at 4 inches thick, you need approximately 1.23 cubic yards of concrete, or about 56 bags of 80-lb concrete mix. At 6 inches thick, you need 1.85 cubic yards or about 84 bags. Always round up to the nearest half-yard when ordering ready-mix concrete, as suppliers do not sell partial yards.</div></div>
+    <div class="faq-item"><div class="faq-question">How many bags of concrete in a cubic yard?</div><div class="faq-answer">One cubic yard of concrete requires approximately 45 bags of 80-lb concrete mix, or 60 bags of 60-lb mix. An 80-lb bag yields about 0.6 cubic feet of concrete, while a 60-lb bag yields about 0.45 cubic feet. For small projects, bagged concrete is convenient. For anything over 1 cubic yard, ordering ready-mix concrete from a supplier is usually cheaper and less labor-intensive.</div></div>
+    <div class="faq-item"><div class="faq-question">How thick should a concrete slab be?</div><div class="faq-answer">Most residential concrete slabs are 4 inches thick. Driveways and garage floors should be 5–6 inches thick to handle vehicle weight. Shed foundations and patios can be 4 inches. Footings for foundations are typically 8–12 inches thick and 16–24 inches wide, depending on local building codes and soil conditions. Always check with your local building department for specific requirements.</div></div>
+    <div class="faq-item"><div class="faq-question">Should I use bagged concrete or ready-mix?</div><div class="faq-answer">Use bagged concrete for projects under 1 cubic yard (about 45 bags of 80-lb mix). It is convenient, requires no delivery scheduling, and you can work at your own pace. For projects over 1 cubic yard, ready-mix concrete is almost always cheaper per cubic yard and saves enormous labor. A cubic yard of bagged concrete requires mixing 45 bags by hand or with a small mixer—ready-mix trucks deliver it pre-mixed and pour it directly.</div></div>
+    <div class="faq-item"><div class="faq-question">How much does concrete cost per cubic yard?</div><div class="faq-answer">As of 2026, the national average for ready-mix concrete is $130–$170 per cubic yard, depending on your location and the mix strength (PSI). Bagged concrete costs about $5–$7 per 80-lb bag, which works out to roughly $225–$315 per cubic yard. Delivery fees for ready-mix typically add $50–$100 per load. Short-load fees (under 3–5 cubic yards) may add another $50–$100.</div></div>
+  </div>
+
+  <div class="card">
+    <h2>Related Tools</h2>
+    <div class="related-tools">
+      <a href="paint-calculator.html" class="related-tool"><h4>Paint Calculator</h4><p>Calculate gallons needed for walls, ceilings, and trim.</p></a>
+      <a href="flooring-calculator.html" class="related-tool"><h4>Flooring Calculator</h4><p>Estimate square footage and material costs for floors.</p></a>
+      <a href="tile-calculator.html" class="related-tool"><h4>Tile Calculator</h4><p>Figure out how many tiles you need for bathrooms and kitchens.</p></a>
+      <a href="mulch-calculator.html" class="related-tool"><h4>Mulch Calculator</h4><p>Calculate cubic yards and bags for garden beds and pathways.</p></a>
+    </div>
+  </div>
+</main>
+
+<script>
+function toggleConcType(){
+  const t=document.getElementById('ctype').value;
+  const g=document.getElementById('cdgroup');
+  if(t==='column'){g.querySelector('label').textContent='Height (inches)';document.getElementById('cd').placeholder='e.g. 48';}
+  else if(t==='footing'){g.querySelector('label').textContent='Depth (inches)';document.getElementById('cd').placeholder='e.g. 8';}
+  else{g.querySelector('label').textContent='Thickness (inches)';document.getElementById('cd').placeholder='e.g. 4';}
+}
+function calcConcrete(){
+  const l=parseFloat(document.getElementById('cl').value)||0;
+  const w=parseFloat(document.getElementById('cw').value)||0;
+  const d=parseFloat(document.getElementById('cd').value)||0;
+  const type=document.getElementById('ctype').value;
+  const mix=document.getElementById('cmix').value;
+  const price=parseFloat(document.getElementById('cprice').value)||0;
+  const waste=parseFloat(document.getElementById('cwaste').value)||0;
+  const delivery=parseFloat(document.getElementById('cdelivery').value)||0;
+  if(l<=0||w<=0||d<=0){alert('Please enter valid dimensions greater than zero.');return;}
+  if(price<0||delivery<0||waste<0||waste>50){alert('Please enter valid positive values for price, delivery, and waste.');return;}
+  let volCf=0;
+  if(type==='column'){volCf=(l/12)*(w/12)*(d/12);}
+  else{volCf=l*w*(d/12);}
+  const volCy=volCf/27;
+  const volWaste=volCf*(1+waste/100);
+  const volCyWaste=volWaste/27;
+  let bags=0,unitLabel='';
+  if(mix==='bag80'){bags=Math.ceil(volWaste/0.6);unitLabel='bags (80-lb)';}
+  else if(mix==='bag60'){bags=Math.ceil(volWaste/0.45);unitLabel='bags (60-lb)';}
+  else{bags=Math.ceil(volCyWaste*2)/2;unitLabel='cubic yards';}
+  const matCost=mix==='readymix'?bags*price:bags*price;
+  const total=matCost+delivery;
+  document.getElementById('vcf').textContent=volCf.toFixed(2)+' cu ft';
+  document.getElementById('vcy').textContent=volCy.toFixed(2)+' cu yd';
+  document.getElementById('cbags').textContent=bags+' '+unitLabel;
+  document.getElementById('cbaglabel').textContent=mix==='readymix'?'Cubic Yards Needed (with waste)':'Bags Needed (with waste)';
+  document.getElementById('ccost').textContent='$'+matCost.toFixed(2);
+  document.getElementById('cdel').textContent='$'+delivery.toFixed(2);
+  document.getElementById('ctotal').textContent='$'+total.toFixed(2);
+  document.getElementById('cresult').classList.add('show');
+}
+</script>
+
+<footer>
+  <div class="container">
+    <div>
+      <h4>HomeCalc Pro</h4>
+      <p style="color:#94a3b8;font-size:.9rem">Free online calculators for home improvement and DIY projects. Plan smarter, waste less, and save money. Part of the WebTools3 network.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <a href="paint-calculator.html">Paint Calculator</a>
+      <a href="concrete-calculator.html">Concrete Calculator</a>
+      <a href="flooring-calculator.html">Flooring Calculator</a>
+      <a href="tile-calculator.html">Tile Calculator</a>
+      <a href="drywall-calculator.html">Drywall Calculator</a>
+      <a href="mulch-calculator.html">Mulch Calculator</a>
+      <a href="gravel-calculator.html">Gravel Calculator</a>
+      <a href="fence-calculator.html">Fence Calculator</a>
+      <a href="sod-calculator.html">Sod Calculator</a>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+      <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="bottom">
+      © 2026 HomeCalc Pro. All rights reserved. | HomeCalc Pro is a participant in the Amazon Services LLC Associates Program. | Part of the WebTools3 network.
+    </div>
+  </div>
+</footer>
+<script>
+function toggleMenu(){document.querySelector('nav').classList.toggle('active')}
+document.querySelectorAll('.faq-question').forEach(q=>{q.addEventListener('click',()=>{q.parentElement.classList.toggle('active')})});
+document.querySelectorAll('.calculator input, .calculator select').forEach(el=>{el.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();calcConcrete();}});});
+</script>
+</body>
+</html>

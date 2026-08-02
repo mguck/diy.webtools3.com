@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paint Calculator: How Much Paint Do I Need? | HomeCalc Pro</title>
+<meta name="description" content="Free paint calculator. Calculate how many gallons of paint you need for walls, ceilings, and trim. Includes one-coat vs two-coat estimates, cost breakdown, and brand coverage comparison.">
+<meta name="keywords" content="paint calculator, how much paint do i need, gallons of paint per square foot, paint estimator, room paint calculator, exterior paint calculator, primer calculator">
+<meta name="author" content="HomeCalc Pro Editorial Team">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://diy.webtools3.com/paint-calculator.html">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22url(%23fg)%22/%3E%3Ctext x=%2250%22 y=%2270%22 font-size=%2260%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial, sans-serif%22%3EH%3C/text%3E%3Cdefs%3E%3ClinearGradient id=%22fg%22 x1=%220%22 y1=%220%22 x2=%22100%22 y2=%22100%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop stop-color=%22%232563eb%22/%3E%3Cstop offset=%221%22 stop-color=%22%231d4ed8%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22url(%23fg)%22/%3E%3Ctext x=%2250%22 y=%2270%22 font-size=%2260%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial, sans-serif%22%3EH%3C/text%3E%3Cdefs%3E%3ClinearGradient id=%22fg%22 x1=%220%22 y1=%220%22 x2=%22100%22 y2=%22100%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop stop-color=%22%232563eb%22/%3E%3Cstop offset=%221%22 stop-color=%22%231d4ed8%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E">
+<meta property="og:title" content="Paint Calculator: How Much Paint Do I Need? | HomeCalc Pro">
+<meta property="og:description" content="Free paint calculator. Calculate how many gallons of paint you need for walls, ceilings, and trim. Includes one-coat vs two-coat estimates, cost breakdown, and brand coverage comparison.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://diy.webtools3.com/paint-calculator.html">
+<meta property="og:image" content="https://diy.webtools3.com/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paint Calculator: How Much Paint Do I Need? | HomeCalc Pro">
+<meta name="twitter:description" content="Free paint calculator. Calculate how many gallons of paint you need for walls, ceilings, and trim. Includes one-coat vs two-coat estimates, cost breakdown, and brand coverage comparison.">
+<meta name="twitter:image" content="https://diy.webtools3.com/og-image.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much paint do I need for a 12x12 room?","acceptedAnswer":{"@type":"Answer","text":"For a standard 12×12 room with 8-foot ceilings, you need approximately 1 gallon for the walls (one coat) or 2 gallons for two coats. If you are also painting the ceiling, add an extra 0.5 gallon."}},{"@type":"Question","name":"How many square feet does a gallon of paint cover?","acceptedAnswer":{"@type":"Answer","text":"One gallon of paint typically covers 350 to 400 square feet with one coat on a smooth, primed surface. High-quality paints may cover up to 400 sq ft, while cheaper paints or rough surfaces may only cover 300 sq ft."}},{"@type":"Question","name":"Do I need primer before painting?","acceptedAnswer":{"@type":"Answer","text":"You need primer when painting over bare drywall, stained surfaces, or when making a dramatic color change. Primer is not necessary if you are repainting a wall with the same or similar color."}},{"@type":"Question","name":"How much extra paint should I buy?","acceptedAnswer":{"@type":"Answer","text":"Buy 10–15% more paint than the calculator suggests. This extra buffer covers touch-ups, cutting in around trim, and mistakes."}},{"@type":"Question","name":"How many coats of paint do I need?","acceptedAnswer":{"@type":"Answer","text":"Most interior walls need two coats for a professional finish. One coat is usually sufficient if you are repainting with the same color and the wall is in good condition."}}]}</script>
+<style>
+:root{--primary:#2563eb;--primary-dark:#1d4ed8;--secondary:#10b981;--accent:#f59e0b;--bg:#f8fafc;--card:#ffffff;--text:#1e293b;--text-light:#64748b;--border:#e2e8f0;--radius:12px;--shadow:0 4px 6px -1px rgba(0,0,0,0.1),0 2px 4px -2px rgba(0,0,0,0.1);--shadow-lg:0 10px 15px -3px rgba(0,0,0,0.1),0 4px 6px -4px rgba(0,0,0,0.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+img,svg{max-width:100%;height:auto}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;padding:16px 0;position:sticky;top:0;z-index:100;box-shadow:var(--shadow-lg)}
+header .container{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.4rem;font-weight:700;text-decoration:none;color:#fff}
+.logo svg{width:36px;height:36px}
+nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+nav a{color:rgba(255,255,255,0.9);text-decoration:none;font-weight:500;transition:color .2s;font-size:.95rem}
+nav a:hover{color:#fff}
+.mobile-menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--primary),#1e40af);color:#fff;padding:60px 0 50px;text-align:center}
+.hero h1{font-size:2.8rem;font-weight:800;margin-bottom:16px;letter-spacing:-0.02em}
+.hero p{font-size:1.2rem;opacity:.9;max-width:700px;margin:0 auto 30px}
+.hero-stats{display:flex;justify-content:center;gap:40px;margin-top:30px;flex-wrap:wrap}
+.hero-stat{text-align:center}
+.hero-stat .num{font-size:2rem;font-weight:800}
+.hero-stat .label{font-size:.9rem;opacity:.8}
+.breadcrumb{background:#fff;border-bottom:1px solid var(--border);padding:12px 0;font-size:.85rem;color:var(--text-light)}
+.breadcrumb a{color:var(--primary);text-decoration:none}
+.breadcrumb span{margin:0 8px}
+main{padding:40px 0}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;margin-bottom:24px}
+.card h2{font-size:1.6rem;margin-bottom:16px;color:var(--text);display:flex;align-items:center;gap:10px}
+.card h2 svg{width:28px;height:28px;color:var(--primary)}
+.card h3{font-size:1.2rem;margin:20px 0 10px;color:var(--text)}
+.card p{margin-bottom:12px;color:var(--text-light)}
+.card ul{margin:12px 0 12px 20px;color:var(--text-light)}
+.card li{margin-bottom:6px}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:30px 0}
+.tool-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;transition:transform .2s,box-shadow .2s;text-decoration:none;color:var(--text);border:1px solid var(--border)}
+.tool-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
+.tool-card .icon{width:48px;height:48px;background:linear-gradient(135deg,var(--primary),var(--primary-dark));border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.tool-card .icon svg{width:28px;height:28px;color:#fff}
+.tool-card h3{font-size:1.2rem;margin-bottom:8px}
+.tool-card p{font-size:.9rem;color:var(--text-light)}
+.calculator{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;margin-bottom:24px;border:1px solid var(--border)}
+.calculator h2{font-size:1.5rem;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-weight:600;margin-bottom:6px;font-size:.95rem}
+.form-group input,.form-group select{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:8px;font-size:1rem;transition:border-color .2s,box-shadow .2s}
+.form-group input:focus,.form-group select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(37,99,235,0.1)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.form-row{grid-template-columns:1fr}}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;border:none;padding:14px 28px;border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer;transition:transform .2s,box-shadow .2s;width:100%}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 16px -4px rgba(37,99,235,0.3)}
+.btn-primary:active{transform:translateY(0)}
+.result-box{background:linear-gradient(135deg,#f0fdf4,#dcfce7);border:1px solid #86efac;border-radius:8px;padding:20px;margin-top:20px;display:none}
+.result-box.show{display:block}
+.result-box h3{color:#166534;margin-bottom:12px;font-size:1.1rem}
+.result-item{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed #bbf7d0}
+.result-item:last-child{border-bottom:none;font-weight:700;color:#166534;font-size:1.1rem}
+.faq-item{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden;border:1px solid var(--border)}
+.faq-question{padding:18px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;transition:background .2s}
+.faq-question:hover{background:#f8fafc}
+.faq-question::after{content:'+';font-size:1.4rem;color:var(--primary);transition:transform .2s}
+.faq-item.active .faq-question::after{transform:rotate(45deg)}
+.faq-answer{padding:0 24px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s;color:var(--text-light);line-height:1.7}
+.faq-item.active .faq-answer{padding:0 24px 18px;max-height:800px}
+.toc{background:#f1f5f9;border-radius:8px;padding:20px;margin-bottom:24px}
+.toc h3{font-size:1rem;margin-bottom:12px}
+.toc ul{list-style:none;margin:0}
+.toc li{margin-bottom:8px}
+.toc a{color:var(--primary);text-decoration:none;font-size:.95rem}
+.toc a:hover{text-decoration:underline}
+.related-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+.related-tool{background:#f8fafc;border-radius:8px;padding:16px;text-decoration:none;color:var(--text);border:1px solid var(--border);transition:all .2s}
+.related-tool:hover{background:#fff;border-color:var(--primary);box-shadow:var(--shadow)}
+.related-tool h4{font-size:1rem;margin-bottom:4px}
+.related-tool p{font-size:.85rem;color:var(--text-light)}
+.adsense-placeholder{background:#f1f5f9;border:2px dashed var(--border);border-radius:8px;padding:40px;text-align:center;color:var(--text-light);margin:24px 0;font-size:.9rem}
+.adsense-placeholder span{display:block;font-weight:600;color:var(--text);margin-bottom:4px}
+.disclaimer{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:16px;margin:24px 0;font-size:.9rem;color:#92400e}
+.disclaimer strong{color:#78350f}
+.affiliate-box{background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:16px;margin:20px 0;font-size:.9rem;color:#1e40af}
+.affiliate-box a{color:var(--primary);font-weight:600}
+.schema-json{display:none}
+.seo-article h2{font-size:1.4rem;margin:28px 0 12px;color:var(--text)}
+.seo-article h3{font-size:1.15rem;margin:20px 0 8px;color:var(--text)}
+.seo-article p{margin-bottom:12px;color:var(--text-light);line-height:1.75}
+.seo-article ul{margin:12px 0 12px 24px;color:var(--text-light)}
+.seo-article li{margin-bottom:8px;line-height:1.65}
+.seo-article strong{color:var(--text)}
+.comparison-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.9rem}
+.comparison-table th{background:#f1f5f9;padding:10px;text-align:left;border-bottom:2px solid var(--border);font-weight:600}
+.comparison-table td{padding:10px;border-bottom:1px solid var(--border);color:var(--text-light)}
+.comparison-table tr:hover td{background:#f8fafc}
+.tip-box{background:#ecfdf5;border-left:4px solid var(--secondary);padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0}
+.tip-box strong{color:#065f46}
+.tip-box p{margin:0;color:#065f46}
+.warning-box{background:#fef2f2;border-left:4px solid #ef4444;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0}
+.warning-box strong{color:#991b1b}
+.warning-box p{margin:0;color:#991b1b}
+footer{background:#0f172a;color:#94a3b8;padding:40px 0 20px;margin-top:40px}
+footer .container{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+footer h4{color:#f8fafc;margin-bottom:16px;font-size:1.1rem}
+footer a{color:#94a3b8;text-decoration:none;display:block;margin-bottom:10px;transition:color .2s}
+footer a:hover{color:#fff}
+footer .bottom{border-top:1px solid #1e293b;margin-top:30px;padding-top:20px;text-align:center;font-size:.85rem}
+@media(max-width:768px){.hero h1{font-size:2rem}.hero-stats{gap:20px}.mobile-menu-btn{display:block}nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--primary-dark);flex-direction:column;padding:20px;gap:16px}nav.active{display:flex}.form-row{grid-template-columns:1fr}.tool-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://diy.webtools3.com/index.html"},{"@type":"ListItem","position":2,"name":"Paint Calculator","item":"https://diy.webtools3.com/paint-calculator.html"}]}</script>
+</head>
+<body>
+<header>
+  <div class="container">
+    <a href="index.html" class="logo"><svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="36" rx="8" fill="url(#lg)"/><path d="M8 26L14 12L20 26M11 20H17" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 26V12M22 12L26 16M22 12L18 16" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs></svg> HomeCalc Pro</a>
+    <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+    <nav>
+      <a href="paint-calculator.html">Paint</a>
+      <a href="concrete-calculator.html">Concrete</a>
+      <a href="flooring-calculator.html">Flooring</a>
+      <a href="tile-calculator.html">Tile</a>
+      <a href="drywall-calculator.html">Drywall</a>
+      <a href="mulch-calculator.html">Mulch</a>
+      <a href="gravel-calculator.html">Gravel</a>
+      <a href="fence-calculator.html">Fence</a>
+      <a href="sod-calculator.html">Sod</a>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb"><div class="container"><a href="index.html">Home</a> <span>/</span> Paint Calculator</div></div>
+<main class="container">
+  <div class="calculator">
+    <h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a15.995 15.995 0 00-3.388 1.62m5.043.025a15.994 15.994 0 01-1.622 3.395"/></svg> Paint Calculator</h2>
+    <p style="color:var(--text-light);margin-bottom:20px">Enter your room dimensions and paint details to get an accurate estimate of how much paint you need. Includes ceiling, trim, and cost breakdown.</p>
+    <div class="form-row"><div class="form-group"><label>Room Length (ft)</label><input type="number" id="pl" placeholder="e.g. 12" step="0.1" min="0"></div><div class="form-group"><label>Room Width (ft)</label><input type="number" id="pw" placeholder="e.g. 10" step="0.1" min="0"></div></div>
+    <div class="form-row"><div class="form-group"><label>Wall Height (ft)</label><input type="number" id="ph" placeholder="e.g. 8" step="0.1" min="0"></div><div class="form-group"><label>Number of Doors</label><input type="number" id="pd" placeholder="e.g. 1" min="0" value="0"></div></div>
+    <div class="form-row"><div class="form-group"><label>Number of Windows</label><input type="number" id="pwin" placeholder="e.g. 1" min="0" value="0"></div><div class="form-group"><label>Paint Quality / Coverage</label><select id="pcov"><option value="350">Standard (350 sq ft/gal)</option><option value="400">Premium (400 sq ft/gal)</option><option value="300">Budget / Rough Surface (300 sq ft/gal)</option></select></div></div>
+    <div class="form-row"><div class="form-group"><label>Number of Coats</label><select id="pcoat"><option value="1">One Coat</option><option value="2" selected>Two Coats</option><option value="3">Three Coats</option></select></div><div class="form-group"><label>Paint Price per Gallon ($)</label><input type="number" id="pprice" placeholder="e.g. 35" step="0.01" min="0" value="35"></div></div>
+    <div class="form-group"><label><input type="checkbox" id="pceil" style="width:auto;margin-right:8px"> Include Ceiling</label></div>
+    <div class="form-group"><label><input type="checkbox" id="ptrim" style="width:auto;margin-right:8px"> Include Trim (baseboards, door frames)</label></div>
+    <button class="btn-primary" onclick="calcPaint()">Calculate Paint Needed</button>
+    <div class="result-box" id="presult">
+      <h3>📊 Paint Estimate</h3>
+      <div class="result-item"><span>Total Wall Area</span><span id="parea">—</span></div>
+      <div class="result-item"><span>Subtract Doors/Windows</span><span id="psub">—</span></div>
+      <div class="result-item"><span>Net Paintable Area</span><span id="pnet">—</span></div>
+      <div class="result-item"><span>Ceiling Area</span><span id="pceilarea">—</span></div>
+      <div class="result-item"><span>Trim Length</span><span id="ptrimlen">—</span></div>
+      <div class="result-item" style="border-top:2px solid #86efac;margin-top:8px;padding-top:12px"><span>Gallons Needed (Walls)</span><span id="pgal">—</span></div>
+      <div class="result-item"><span>Gallons Needed (Ceiling)</span><span id="pceilgal">—</span></div>
+      <div class="result-item"><span>Quarts Needed (Trim)</span><span id="ptrimgal">—</span></div>
+      <div class="result-item" style="font-size:1.2rem"><span>Estimated Total Cost</span><span id="pcost">—</span></div>
+      <p style="margin-top:12px;font-size:.85rem;color:#166534">Includes a 10% waste buffer for cutting in and touch-ups.</p>
+    </div>
+  </div>
+
+  <div class="affiliate-box"><strong>💡 Shop for Paint on Amazon</strong><br>Looking for the best interior paint? Check out top-rated paints and supplies on <a href="https://www.amazon.com/s?k=interior+paint&tag=homecalcpro-20" target="_blank" rel="nofollow sponsored">Amazon</a>. HomeCalc Pro is an Amazon Associate and earns from qualifying purchases.</div>
+
+  <div class="adsense-placeholder"><span>Advertisement</span>Google AdSense placeholder — responsive ad unit<br><small>Insert your AdSense code here after approval</small></div>
+
+  <div class="toc"><h3>📑 Table of Contents</h3><ul><li><a href="#how-to-calculate">How to Calculate Paint for a Room</a></li><li><a href="#coverage">How Many Square Feet Does a Gallon Cover?</a></li><li><a href="#one-vs-two">One Coat vs. Two Coats</a></li><li><a href="#paint-brands">Paint Coverage by Brand</a></li><li><a href="#room-guide">Paint by Room Size Guide</a></li><li><a href="#exterior">Exterior Paint Calculator Tips</a></li><li><a href="#saving-tips">Tips to Save Money on Paint</a></li><li><a href="#faq">Frequently Asked Questions</a></li></ul></div>
+
+  <div class="card seo-article" id="how-to-calculate">
+    <h2>How to Calculate Paint for a Room</h2>
+    <p>Figuring out how much paint you need is not rocket science, but it is also not as simple as multiplying length by width. Here is the exact method contractors use, and it is the same logic built into our calculator above.</p>
+    <h3>Step 1: Measure the Wall Area</h3>
+    <p>Add up the length of all four walls, then multiply by the ceiling height. For a 12×10 room with 8-foot ceilings, that is (12 + 10 + 12 + 10) × 8 = 352 square feet.</p>
+    <h3>Step 2: Subtract Doors and Windows</h3>
+    <p>A standard interior door is about 21 sq ft. A typical window is roughly 15 sq ft. Do not bother measuring to the inch—rough estimates are fine for paint planning. In our example, one door and one window removes 36 sq ft, leaving 316 sq ft of paintable wall.</p>
+    <h3>Step 3: Account for Coats</h3>
+    <p>Most projects need two coats. If you are painting a light color over a dark wall, you might need three. Multiply your net wall area by the number of coats. Two coats on 316 sq ft = 632 sq ft of "paint work."</p>
+    <h3>Step 4: Divide by Coverage Rate</h3>
+    <p>Check the paint can label. Standard interior paint covers about 350 sq ft per gallon. Premium paints can hit 400 sq ft, while cheap paint or rough texture might drop to 300. Divide your total paint-work area by the coverage rate. In our example, 632 ÷ 350 = 1.8 gallons. Round up to 2 gallons because you cannot buy 0.8 gallons.</p>
+    <h3>Step 5: Add a Waste Buffer</h3>
+    <p>Professionals always add 10% for cutting in, roller drips, and touch-ups. Two gallons plus 10% = 2.2 gallons. Since paint is sold in whole gallons, you need <strong>3 gallons total</strong> for a safe, stress-free job.</p>
+  </div>
+
+  <div class="card seo-article" id="coverage">
+    <h2>How Many Square Feet Does a Gallon of Paint Cover?</h2>
+    <p>This is the most common question we get, and the honest answer is: it depends. The coverage rate varies based on paint quality, surface texture, and whether you are using a primer.</p>
+    <ul>
+      <li><strong>High-quality latex paint on smooth drywall:</strong> 350–400 sq ft per gallon</li>
+      <li><strong>Mid-grade paint on lightly textured walls:</strong> 300–350 sq ft per gallon</li>
+      <li><strong>Budget paint or rough/stucco surfaces:</strong> 250–300 sq ft per gallon</li>
+      <li><strong>Primer on bare drywall:</strong> 300–400 sq ft per gallon</li>
+      <li><strong>Ceiling paint (flat finish):</strong> 350–400 sq ft per gallon</li>
+      <li><strong>Trim paint (semi-gloss, brushed):</strong> 300–350 sq ft per gallon, but trim is measured in linear feet, not square feet</li>
+    </ul>
+    <p>Pro tip: always check the specific product label. Brands like Sherwin-Williams, Behr, and Benjamin Moore list exact coverage on every can. If you are buying online, the coverage is almost always listed in the product description. When in doubt, assume 350 sq ft per gallon for walls and you will rarely be short.</p>
+  </div>
+
+  <div class="card seo-article" id="one-vs-two">
+    <h2>One Coat vs. Two Coats: What Is the Difference?</h2>
+    <p>We have all seen the "one-coat coverage" claims on paint cans. In reality, one coat is almost never enough for a professional-looking finish, unless you are repainting with the exact same color on a wall that is already in perfect condition.</p>
+    <p><strong>One coat is enough when:</strong></p>
+    <ul>
+      <li>You are repainting with the same or a very similar color</li>
+      <li>The existing paint is smooth, clean, and not faded</li>
+      <li>You are using a high-quality paint with excellent hide</li>
+      <li>You do not mind a slightly uneven finish (acceptable for garages, basements, or rental units)</li>
+    </ul>
+    <p><strong>Two coats are needed when:</strong></p>
+    <ul>
+      <li>You are changing colors (especially light over dark or vice versa)</li>
+      <li>The wall has patches, repairs, or primer spots</li>
+      <li>You want a uniform, durable finish that will last 5+ years</li>
+      <li>You are using a lower-quality paint that has weak hide</li>
+    </ul>
+    <p><strong>Three coats are needed when:</strong></p>
+    <ul>
+      <li>You are covering a very dark color with a light one (e.g., navy to white)</li>
+      <li>You are painting over wallpaper glue residue or stains</li>
+      <li>You are using a highly saturated or bold color like red, deep blue, or bright yellow</li>
+    </ul>
+    <p>The bottom line: for most homeowners, budget for two coats. It takes more time and money upfront, but the finish will look better and last longer, which saves you from repainting sooner.</p>
+  </div>
+
+  <div class="card seo-article" id="paint-brands">
+    <h2>Paint Coverage by Brand: A Quick Reference</h2>
+    <p>Not all paints are created equal. Here is how the major brands stack up in terms of coverage per gallon, based on manufacturer specs and contractor feedback:</p>
+    <ul>
+      <li><strong>Behr Premium Plus Ultra:</strong> 350–400 sq ft/gal. Widely available at Home Depot. Good balance of price and quality. Often on sale for $30–35/gallon.</li>
+      <li><strong>Sherwin-Williams Duration Home:</strong> 350–400 sq ft/gal. Higher price point ($50–65/gallon) but exceptional durability and washability. A favorite among professional painters.</li>
+      <li><strong>Benjamin Moore Regal Select:</strong> 400–450 sq ft/gal. Premium option ($55–70/gallon). Excellent hide and a huge color selection. Available at independent retailers.</li>
+      <li><strong>Valspar Signature:</strong> 350–400 sq ft/gal. Mid-range option sold at Lowe's. Decent quality, often discounted. Good for DIYers on a budget.</li>
+      <li><strong>Glidden Essentials:</strong> 300–350 sq ft/gal. Budget option ($15–20/gallon). Fine for utility spaces, but expect to use more paint and possibly need a third coat for full coverage.</li>
+    </ul>
+    <p>Keep in mind that manufacturer coverage numbers assume ideal conditions: smooth, primed drywall, applied with a roller at the recommended thickness. Real-world coverage is usually 10–15% less.</p>
+  </div>
+
+  <div class="card seo-article" id="room-guide">
+    <h2>Paint by Room Size: Quick Reference Table</h2>
+    <p>Use this table as a starting point for common room sizes. All estimates assume 8-foot ceilings, two coats, standard 350 sq ft/gallon coverage, and include a 10% waste buffer.</p>
+    <table class="comparison-table">
+      <tr><th>Room Size</th><th>Wall Gallons</th><th>Ceiling Gallons</th><th>Total Gallons</th><th>Est. Cost ($35/gal)</th></tr>
+      <tr><td>10×10 (small bedroom)</td><td>2</td><td>1</td><td>3</td><td>$105</td></tr>
+      <tr><td>12×12 (standard bedroom)</td><td>3</td><td>1</td><td>4</td><td>$140</td></tr>
+      <tr><td>12×16 (master bedroom)</td><td>4</td><td>1</td><td>5</td><td>$175</td></tr>
+      <tr><td>10×12 (home office)</td><td>3</td><td>1</td><td>4</td><td>$140</td></tr>
+      <tr><td>8×10 (nursery)</td><td>2</td><td>1</td><td>3</td><td>$105</td></tr>
+      <tr><td>20×20 (living room)</td><td>6</td><td>2</td><td>8</td><td>$280</td></tr>
+    </table>
+    <p>These are rough estimates. Always use our calculator above for your exact room dimensions, door/window count, and paint quality.</p>
+  </div>
+
+  <div class="card seo-article" id="exterior">
+    <h2>Exterior Paint Calculator: What You Need to Know</h2>
+    <p>Exterior painting is a completely different beast from interior painting. The surface materials, weather exposure, and preparation requirements all affect how much paint you need.</p>
+    <ul>
+      <li><strong>Surface material matters more:</strong> Smooth siding (vinyl, aluminum) covers 350–400 sq ft/gal. Rough wood or stucco covers 250–300 sq ft/gal. Brick covers 200–250 sq ft/gal because it is so porous.</li>
+      <li><strong>Primer is almost always required:</strong> Exterior surfaces are exposed to sun, rain, and temperature swings. A quality exterior primer seals the surface and prevents peeling. Budget for one coat of primer plus two coats of paint.</li>
+      <li><strong>Paint quality is critical:</strong> Cheap exterior paint fades and peels in 2–3 years. Quality exterior paint (Sherwin-Williams Duration, Benjamin Moore Aura) lasts 10–15 years. The upfront cost is higher but the long-term value is enormous.</li>
+      <li><strong>Trim and accents need separate paint:</strong> Exterior trim is usually painted with semi-gloss or gloss paint, which has different coverage rates than flat siding paint.</li>
+      <li><strong>Weather window:</strong> Paint when temperatures are between 50°F and 85°F with low humidity. Painting in direct sun or high humidity causes the paint to dry too fast or too slow, leading to poor adhesion.</li>
+    </ul>
+    <p>For exterior projects, always add 15–20% waste instead of 10%. Exterior surfaces are irregular, and you will waste more paint on cutting in around windows, doors, and trim.</p>
+  </div>
+
+  <div class="card seo-article" id="saving-tips">
+    <h2>Tips to Save Money on Your Paint Project</h2>
+    <ul>
+      <li><strong>Buy during holiday sales:</strong> Memorial Day, Labor Day, and Black Friday are when Home Depot and Lowe's run their biggest paint promotions. You can often save 30–40%.</li>
+      <li><strong>Use paint-and-primer-in-one:</strong> For most repainting jobs, a quality paint with built-in primer eliminates the need for a separate primer coat, saving you time and money.</li>
+      <li><strong>Measure twice, buy once:</strong> Use our calculator above to avoid over-buying. Unused paint is hard to return and takes up garage space.</li>
+      <li><strong>Choose the right sheen:</strong> Flat paint is cheaper than semi-gloss and hides imperfections better. Save semi-gloss for trim, bathrooms, and kitchens where washability matters.</li>
+      <li><strong>Buy in 5-gallon buckets:</strong> If you need more than 3 gallons, a 5-gallon bucket is usually cheaper per gallon than individual cans. Plus, you avoid slight color batch variations.</li>
+      <li><strong>Don't skip the ceiling:</strong> A freshly painted ceiling makes walls look brighter and cleaner. Ceiling paint is cheaper than wall paint (about $20–25/gallon), and the impact is huge.</li>
+      <li><strong>Paint in the right order:</strong> Ceiling first, then walls, then trim. This prevents drips on finished surfaces and reduces touch-ups.</li>
+    </ul>
+  </div>
+
+  <div class="disclaimer"><strong>Disclaimer:</strong> This calculator provides estimates only. Actual paint requirements vary based on surface texture, application method, color change, and product quality. Always consult the manufacturer's coverage specifications and consider buying 10–15% extra for touch-ups. HomeCalc Pro is not liable for material shortages or overages.</div>
+
+  <div class="adsense-placeholder"><span>Advertisement</span>Google AdSense placeholder — responsive ad unit<br><small>Insert your AdSense code here after approval</small></div>
+
+  <div class="card" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item"><div class="faq-question">How much paint do I need for a 12×12 room?</div><div class="faq-answer">For a standard 12×12 room with 8-foot ceilings, you need approximately 1 gallon for the walls (one coat) or 2 gallons for two coats. If you are also painting the ceiling, add an extra 0.5 gallon. This assumes one door and one window and uses a standard coverage rate of 350 sq ft per gallon.</div></div>
+    <div class="faq-item"><div class="faq-question">How many square feet does a gallon of paint cover?</div><div class="faq-answer">One gallon of paint typically covers 350 to 400 square feet with one coat on a smooth, primed surface. High-quality paints may cover up to 400 sq ft, while cheaper paints or rough surfaces may only cover 300 sq ft. Always check the manufacturer's label for the exact coverage rate.</div></div>
+    <div class="faq-item"><div class="faq-question">Do I need primer before painting?</div><div class="faq-answer">You need primer when painting over bare drywall, stained surfaces, or when making a dramatic color change (e.g., dark to light). Primer is not necessary if you are repainting a wall with the same or similar color and the existing paint is in good condition. Many modern paints are paint-and-primer-in-one, which can save a step.</div></div>
+    <div class="faq-item"><div class="faq-question">How much extra paint should I buy?</div><div class="faq-answer">Buy 10–15% more paint than the calculator suggests. This extra buffer covers touch-ups, cutting in around trim, and mistakes. It is also wise to keep a small amount leftover (stored in an airtight jar) for future repairs. Running out of a custom-mixed color mid-project is a nightmare because matching the exact shade later is nearly impossible.</div></div>
+    <div class="faq-item"><div class="faq-question">How many coats of paint do I need?</div><div class="faq-answer">Most interior walls need two coats for a professional finish. One coat is usually sufficient if you are repainting with the same color and the wall is in good condition. Dark or bold colors often require three coats, especially if you are covering a light color. Always let the first coat dry completely (usually 4 hours) before applying the second.</div></div>
+  </div>
+
+  <div class="card">
+    <h2>Related Tools</h2>
+    <div class="related-tools">
+      <a href="flooring-calculator.html" class="related-tool"><h4>Flooring Calculator</h4><p>Calculate square footage and material costs for your next floor project.</p></a>
+      <a href="tile-calculator.html" class="related-tool"><h4>Tile Calculator</h4><p>Figure out how many tiles you need for bathrooms and kitchens.</p></a>
+      <a href="drywall-calculator.html" class="related-tool"><h4>Drywall Calculator</h4><p>Estimate sheets, mud, and screws for walls and ceilings.</p></a>
+      <a href="concrete-calculator.html" class="related-tool"><h4>Concrete Calculator</h4><p>Calculate cubic yards and bags for slabs and foundations.</p></a>
+    </div>
+  </div>
+</main>
+
+<script>
+function calcPaint(){
+  const l=parseFloat(document.getElementById('pl').value)||0;
+  const w=parseFloat(document.getElementById('pw').value)||0;
+  const h=parseFloat(document.getElementById('ph').value)||0;
+  const doors=parseInt(document.getElementById('pd').value)||0;
+  const wins=parseInt(document.getElementById('pwin').value)||0;
+  const cov=parseInt(document.getElementById('pcov').value)||350;
+  const coats=parseInt(document.getElementById('pcoat').value)||2;
+  const price=parseFloat(document.getElementById('pprice').value)||35;
+  const ceil=document.getElementById('pceil').checked;
+  const trim=document.getElementById('ptrim').checked;
+  if(l<=0||w<=0||h<=0){alert('Please enter valid room dimensions greater than zero.');return;}
+  if(price<0||doors<0||wins<0){alert('Please enter valid positive values.');return;}
+  const perimeter=(l+w)*2;
+  const wallArea=perimeter*h;
+  const doorArea=doors*21;
+  const winArea=wins*15;
+  const sub=doorArea+winArea;
+  const netWall=Math.max(0,wallArea-sub);
+  const totalPaintWork=netWall*coats;
+  const wallGallons=Math.ceil((totalPaintWork/cov)*1.1);
+  let ceilArea=0,ceilGallons=0,trimLen=0,trimQt=0;
+  if(ceil){ceilArea=l*w;ceilGallons=Math.ceil((ceilArea/cov)*1.1);}
+  if(trim){trimLen=perimeter;const trimSqFt=trimLen*0.33;trimQt=Math.max(1,Math.ceil((trimSqFt/300)*1.1));}
+  const totalGal=wallGallons+ceilGallons;
+  const trimCost=trimQt*(price/4);
+  const totalCost=(totalGal*price)+trimCost;
+  document.getElementById('parea').textContent=wallArea.toFixed(0)+' sq ft';
+  document.getElementById('psub').textContent='-'+sub.toFixed(0)+' sq ft';
+  document.getElementById('pnet').textContent=netWall.toFixed(0)+' sq ft';
+  document.getElementById('pceilarea').textContent=ceil?ceilArea.toFixed(0)+' sq ft':'N/A';
+  document.getElementById('ptrimlen').textContent=trim?trimLen.toFixed(0)+' linear ft':'N/A';
+  document.getElementById('pgal').textContent=wallGallons+' gallon'+(wallGallons>1?'s':'');
+  document.getElementById('pceilgal').textContent=ceil?ceilGallons+' gallon'+(ceilGallons>1?'s':''):'N/A';
+  document.getElementById('ptrimgal').textContent=trim?trimQt+' quart'+(trimQt>1?'s':''):'N/A';
+  document.getElementById('pcost').textContent='$'+totalCost.toFixed(2);
+  document.getElementById('presult').classList.add('show');
+}
+</script>
+
+<footer>
+  <div class="container">
+    <div>
+      <h4>HomeCalc Pro</h4>
+      <p style="color:#94a3b8;font-size:.9rem">Free online calculators for home improvement and DIY projects. Plan smarter, waste less, and save money. Part of the WebTools3 network.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <a href="paint-calculator.html">Paint Calculator</a>
+      <a href="concrete-calculator.html">Concrete Calculator</a>
+      <a href="flooring-calculator.html">Flooring Calculator</a>
+      <a href="tile-calculator.html">Tile Calculator</a>
+      <a href="drywall-calculator.html">Drywall Calculator</a>
+      <a href="mulch-calculator.html">Mulch Calculator</a>
+      <a href="gravel-calculator.html">Gravel Calculator</a>
+      <a href="fence-calculator.html">Fence Calculator</a>
+      <a href="sod-calculator.html">Sod Calculator</a>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+      <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="bottom">
+      © 2026 HomeCalc Pro. All rights reserved. | HomeCalc Pro is a participant in the Amazon Services LLC Associates Program. | Part of the WebTools3 network.
+    </div>
+  </div>
+</footer>
+<script>
+function toggleMenu(){document.querySelector('nav').classList.toggle('active')}
+document.querySelectorAll('.faq-question').forEach(q=>{q.addEventListener('click',()=>{q.parentElement.classList.toggle('active')})});
+document.querySelectorAll('.calculator input, .calculator select').forEach(el=>{el.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();calcPaint();}});});
+</script>
+</body>
+</html>

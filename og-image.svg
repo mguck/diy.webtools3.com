@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="280" font-family="Arial,sans-serif" font-size="72" font-weight="bold" text-anchor="middle" fill="white">HomeCalc Pro</text>
+  <text x="600" y="360" font-family="Arial,sans-serif" font-size="36" text-anchor="middle" fill="rgba(255,255,255,0.9)">Free DIY & Home Improvement Calculators</text>
+  <text x="600" y="420" font-family="Arial,sans-serif" font-size="24" text-anchor="middle" fill="rgba(255,255,255,0.7)">Paint • Concrete • Flooring • Tile • Drywall • Mulch • Gravel • Fence • Sod</text>
+</svg>
